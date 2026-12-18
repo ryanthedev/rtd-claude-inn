@@ -159,6 +159,15 @@
         "ref": "main"
       },
       "description": "Fixes the spelling and grammar in what you type before Claude reads it, through Haiku, without rephrasing. Code, paths, URLs and slash commands stay exact; any failure or odd reply sends your original. A status line shows what it fixed; /destoopify turns it off or on."
+    },
+    {
+      "name": "tldr",
+      "source": {
+        "source": "github",
+        "repo": "ryanthedev/tldr.skill",
+        "ref": "main"
+      },
+      "description": "Action-first, plain-English agent replies inspired by i-have-adhd and structural ASD-STE100. Ships a Claude Code output style (keep-coding-instructions: true), an on-demand /tldr skill, and an installer for Gemini and Codex."
     }
   ]
 }
