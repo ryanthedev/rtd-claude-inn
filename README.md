@@ -23,7 +23,7 @@ Plugins for Claude Code. Add the marketplace once, install what you need.
 | [what](https://github.com/ryanthedev/what-skills) | Four interrogation skills — requirements, options, blind spots, stress tests — each run by a fresh Fable 5 agent |
 | [systems-design](https://github.com/ryanthedev/systems-design.skill) | Frameworks for system design interviews and architecture review of distributed systems |
 | [herderp](https://github.com/ryanthedev/herderp) | herdr and the Herdr desktop app as one set of MCP tools, moving sessions between them, plus session necromancy |
-| [sdd](https://github.com/ryanthedev/sdd) | Execution & routing plane for AI CLIs (claude, codex, agy, grok, kimi, qwen, mistral) and decision models (gemini-decision-2, gpt-6-luna) with task profiles, quota routing, durable Restate sessions/workflows, and a local video pipeline |
+| [sdd](https://github.com/ryanthedev/sdd) | Host-agnostic execution & credit-routing plane for AI CLIs, external tool plugins (`sdd plugin`), and decision models (`gemini-decision-2`, `gpt-6-luna`) with task profiles, quota routing, loopback `/v1/*` HTTP + SSE daemon, `sdd status`/`sdd wait`, and Restate durable workflows |
 | [siren](https://github.com/ryanthedev/siren) | Mermaid diagrams with a semantic color system, the silent-failure traps mapped, a 20-check preflight validator, and a no-build gallery template |
 | [engram](https://github.com/ryanthedev/engram) | Durable cross-session memory on a self-hosted Engram server, with per-machine identities and opt-in sharing (needs `go install` of `engram-mcp`) |
 | [domod](https://github.com/ryanthedev/domod) | A todo list and notepad you and Claude share across sessions, with action-item harvesting, go/no-go buttons and PR auto-close |
