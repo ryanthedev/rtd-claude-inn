@@ -53,33 +53,6 @@
       "description": "The same kit for Svelte and SvelteKit: docs search, browser automation over CDP, error diagnosis, coding guidance, and accessibility audits."
     },
     {
-      "name": "claude-mux",
-      "source": {
-        "source": "github",
-        "repo": "ryanthedev/claude-mux.mcp",
-        "ref": "main"
-      },
-      "description": "An MCP server for tmux, so an agent can spawn workers, talk to them, share task lists, and run whole tmux sessions without me babysitting it."
-    },
-    {
-      "name": "grug-brain",
-      "source": {
-        "source": "github",
-        "repo": "ryanthedev/grug-brain.mcp",
-        "ref": "main"
-      },
-      "description": "Persistent memory for LLMs. FTS5 search, docs indexing, a dreaming pass, and brain sync across machines, all stored as plain markdown you can read and git-track yourself."
-    },
-    {
-      "name": "penman",
-      "source": {
-        "source": "github",
-        "repo": "ryanthedev/penman",
-        "ref": "main"
-      },
-      "description": "Paste markdown, get it looking right everywhere: Slack, Teams, Discord, Notion, Word, Outlook, Gmail, Confluence, Jira, PowerPoint. Copies styled HTML straight to your clipboard, ready to paste."
-    },
-    {
       "name": "what",
       "source": {
         "source": "github",

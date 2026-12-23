@@ -17,9 +17,6 @@ Plugins for Claude Code. Add the marketplace once, install what you need.
 | [design-for-ai](https://github.com/ryanthedev/design-for-ai) | A research → plan → mock → build design workflow with a composition dealer, dual-blind review, and gated artifacts |
 | [react-native-foundations](https://github.com/ryanthedev/react-native-foundations.skill) | Doc search, iOS Simulator control, error diagnosis, runtime debugging, layout checks, and a11y auditing for React Native |
 | [svelte-foundations](https://github.com/ryanthedev/svelte-foundations.skill) | Svelte/SvelteKit docs, browser automation, error diagnosis, coding guidance, and a11y auditing |
-| [claude-mux](https://github.com/ryanthedev/claude-mux.mcp) | tmux control and multi-agent coordination — spawn workers, messaging, shared task lists |
-| [grug-brain](https://github.com/ryanthedev/grug-brain.mcp) | Persistent memory with FTS5 search, docs indexing, dreaming, and shared brain sync |
-| [penman](https://github.com/ryanthedev/penman) | Markdown to rich text for any platform — copies styled HTML to clipboard ready to paste |
 | [what](https://github.com/ryanthedev/what-skills) | Four interrogation skills — requirements, options, blind spots, stress tests — each run by a fresh Fable 5 agent |
 | [systems-design](https://github.com/ryanthedev/systems-design.skill) | Frameworks for system design interviews and architecture review of distributed systems |
 | [herderp](https://github.com/ryanthedev/herderp) | herdr and the Herdr desktop app as one set of MCP tools, moving sessions between them, plus session necromancy |
@@ -39,9 +36,6 @@ Plugins for Claude Code. Add the marketplace once, install what you need.
 /plugin install design-for-ai@rtd
 /plugin install react-native-foundations@rtd
 /plugin install svelte-foundations@rtd
-/plugin install claude-mux@rtd
-/plugin install grug-brain@rtd
-/plugin install penman@rtd
 /plugin install what@rtd
 /plugin install systems-design@rtd
 /plugin install herderp@rtd
